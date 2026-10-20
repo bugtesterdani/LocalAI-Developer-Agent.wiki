@@ -1,1 +1,1 @@
-Automatisch erzeugt aus [`docs/`](https://github.com/bugtesterdani/LocalAI-Developer-Agent/tree/doku/dokumentation/docs) – Änderungen bitte dort vornehmen, nicht im Wiki (sie werden beim nächsten Push auf `doku/dokumentation` überschrieben).
+Automatisch erzeugt aus [`docs/`](https://github.com/bugtesterdani/LocalAI-Developer-Agent/tree/main/docs) – Änderungen bitte dort vornehmen, nicht im Wiki (sie werden beim nächsten Push auf `main` überschrieben).
