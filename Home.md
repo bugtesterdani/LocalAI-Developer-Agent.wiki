@@ -11,7 +11,8 @@ ausdrückliche Freigabe, ausgeführt wird nur in einer Offline-VM ohne Netzwerkk
 | Du willst … | Lies |
 |---|---|
 | verstehen, was das System macht und wie es aufgebaut ist | [Architektur](Architektur) |
-| es auf einem Windows-PC einrichten | [Inbetriebnahme auf einem neuen Rechner](Inbetriebnahme-Windows) |
+| es aus den fertigen Paketen installieren (MSI, MSIX, .deb) | [Installation](Installation) |
+| es auf einem Windows-PC einrichten | [Inbetriebnahme auf einem neuen Rechner](Inbetriebnahme-Windows) | (aus dem Repository)
 | es auf einem Linux-Host einrichten | [Prüfanleitung M10, Abschnitt 0](Pruefung-M10#0-einrichtung) |
 | damit arbeiten (Chat, Freigaben, Übernahme, Not-Aus) | [Bedienung](Bedienung) |
 | eine Einstellung nachschlagen | [Konfiguration](Konfiguration) |
@@ -45,6 +46,7 @@ ausdrückliche Freigabe, ausgeführt wird nur in einer Offline-VM ohne Netzwerkk
 
 ### Einrichtung
 
+- [Installation aus den Paketen](Installation) – MSI, MSIX, Debian-Paket, eigene Konfiguration, Pakete bauen
 - [Inbetriebnahme auf einem neuen Rechner (Windows)](Inbetriebnahme-Windows)
 - [Toolchains für die Sandbox-VM](Toolchains)
 

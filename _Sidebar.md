@@ -10,6 +10,7 @@
 - [Glossar](Glossar)
 
 **Einrichtung**
+- [Installation (Pakete)](Installation)
 - [Inbetriebnahme (Windows)](Inbetriebnahme-Windows)
 - [Linux-Host (M10)](Pruefung-M10#0-einrichtung)
 - [Toolchains](Toolchains)
