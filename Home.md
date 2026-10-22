@@ -69,6 +69,7 @@ Ergebnisse erwartet werden. Für die Einrichtung eines Teilbereichs sind sie wei
 | M8 | Linux-Gast (Debian 13), mehrere VMs, Start bei Bedarf | [pruefung-M8.md](Pruefung-M8) |
 | M9 | Eigenes Betriebssystem in QEMU booten und debuggen | [pruefung-M9.md](Pruefung-M9) |
 | M10 | Linux-Host mit QEMU und Avalonia-Oberfläche | [pruefung-M10.md](Pruefung-M10) |
+| Erweiterung | Prüfprogramme der Testumgebung erstellen und simulieren (Toolchain `testumgebung`) | [testumgebung.md](https://github.com/bugtesterdani/LocalAI-Developer-Agent/blob/main/docs/testumgebung.md) |
 
 ## Sprache und Konventionen der Dokumentation
 
