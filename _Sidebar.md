@@ -12,6 +12,7 @@
 **Einrichtung**
 - [Installation (Pakete)](Installation)
 - [Inbetriebnahme (Windows)](Inbetriebnahme-Windows)
+- [Edge0 als Modellserver](Edge0)
 - [Linux-Host (M10)](Pruefung-M10#0-einrichtung)
 - [Toolchains](Toolchains)
 
